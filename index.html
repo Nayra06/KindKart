@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KindKart – Share Kindness</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/logo.png" type="image/png">
+</head>
+<body>
+  <canvas id="stars"></canvas>
+  <header>
+    <div class="logo">KindKart</div>
+    <nav>
+      <a href="#acts">Acts</a>
+      <a href="#help">Help</a>
+      <a href="#thanks">Thanks</a>
+      <a href="#discover">NGOs</a>
+    </nav>
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <section class="hero">
+    <h1>Be the reason someone believes in kindness ✨</h1>
+    <div class="actions">
+      <a href="#acts"><button class="glow-button">Share Kind Act</button></a>
+      <a href="#help"><button class="glow-button">Request/Offer Help</button></a>
+      <a href="#thanks"><button class="glow-button">Say Thanks</button></a>
+    </div>
+  </section>
+
+  <section id="acts" class="feature-section">
+    <h2>🤝 Share a Kind Act</h2>
+    <form id="kindForm">
+      <input type="text" name="name" placeholder="Your name" required />
+      <textarea name="message" placeholder="Describe your act of kindness..." required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+    <div id="kindList" class="card-list"></div>
+  </section>
+
+  <section id="help" class="feature-section alt">
+    <h2>🫂 Request or Offer Help</h2>
+    <form id="helpForm">
+      <input type="text" name="hname" placeholder="Your name" required />
+      <select name="type">
+        <option value="Request">Request</option>
+        <option value="Offer">Offer</option>
+      </select>
+      <textarea name="detail" placeholder="Describe your request or offer..." required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+    <div id="helpList" class="card-list"></div>
+  </section>
+
+  <section id="thanks" class="feature-section">
+    <h2>🙏 Gratitude Wall</h2>
+    <form id="thanksForm">
+      <input type="text" name="tname" placeholder="Your name" required />
+      <textarea name="message" placeholder="Thank someone with a kind message..." required></textarea>
+      <button type="submit">Post</button>
+    </form>
+    <div id="thanksList" class="card-list"></div>
+  </section>
+
+  <section id="discover" class="feature-section alt">
+    <h2>🌍 Discover NGOs & Local Heroes</h2>
+    <input type="text" id="searchNGO" placeholder="Search NGO by name or location..." />
+    <div class="card-list" id="ngoList">
+      <div class="card3d"><strong>Goonj</strong><br> Delhi – Urban & Rural Development</div>
+      <div class="card3d"><strong>Smile Foundation</strong><br> India – Education & Healthcare</div>
+      <div class="card3d"><strong>Feeding India</strong><br> Multiple Cities – Hunger Eradication</div>
+      <div class="card3d"><strong>HelpAge India</strong><br> Pan India – Senior Citizens Welfare</div>
+      <div class="card3d"><strong>CRY</strong><br> India – Child Rights and Protection</div>
+    </div>
+  </section>
+
+  <footer>
+    Made with ❤️ by KindKart • Share goodness every day ✨
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
